@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.sqlite
+*.log
+*.err.log
+token.env
+.env
+/local_archive/
+/artifacts/site/*.html
+/data/raw/**
+!/data/raw/README.md
+

@@ -1,0 +1,16 @@
+schema_version: 1
+state:
+  name: "West Virginia"
+  postal_code: "WV"
+  fips_code: "54"
+legislature:
+  lower_chamber: "House"
+  upper_chamber: "Senate"
+sources:
+  official_legislature: null
+  official_elections: null
+status:
+  election_adapter: planned
+  geography_adapter: planned
+  legislative_adapter: planned
+
